@@ -1,0 +1,15 @@
+1. create index.html
+link favicon
+2. integrate fontawsome
+3. integrate tailwind + daisyui
+4. integrate fonts
+5. add style.css
+6. add tailwind.config.js file
+style.css -> 
+add font family english + bangla
+7. work with navbar in daisyui
+add navbar code in header section
+navabr start and navbar end 
+8. work with bannar
+9. work with lessons
+ 
